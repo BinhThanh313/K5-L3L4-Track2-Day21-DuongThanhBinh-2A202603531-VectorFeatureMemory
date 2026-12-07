@@ -1,0 +1,4 @@
+ts,team,engine,build,params
+2026-12-07 16:48:19,2A202603531,qd-int8,,ef=64
+2026-12-07 16:50:01,2A202603531,pg-vchordrq,,probes=10
+2026-12-07 17:31:19,2A202603531,pg-hnsw,"m=12,ef_construction=64",ef_search=35
